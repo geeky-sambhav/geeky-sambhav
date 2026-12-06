@@ -20,10 +20,10 @@ Full-Stack AI Engineer · 3+ years in fintech & AI · Software Engineer @ **Grac
 
 ### 🏆 Achievements
 
-- 🌏 **Crypto.com APAC Hackathon**: World Finalist, Top 5 of 700+ teams
-- 🏅 **DevCreate**: Finalist, Top 6 of 150+ teams
-- 🥇 **Sudohacks**: Winner, 60+ teams
-- 🥈 **Codewars**: 1st Runner-up, 70+ teams
+- 🌏 **Crypto.com APAC Hackathon**: World Finalist
+- 🏅 **DevCreate**: Finalist
+- 🥇 **Sudohacks**: Winner
+- 🥈 **Codewars**: 1st Runner-up
 
 ### 📊 Stats
 
