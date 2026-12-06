@@ -2,7 +2,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&duration=3000&pause=1000&color=6366F1&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Sambhav+%F0%9F%91%8B;Full-Stack+AI+Engineer;Building+LLM+products+end+to+end" alt="Sambhav Gandhi" />
 
-Full-Stack AI Engineer · 3+ years in fintech & AI · Software Engineer @ **Gracie Point**
+Full-Stack AI Engineer · 3+ years in fintech & AI · Software Engineer @ **Gracie Point Holdings**
 
 <a href="https://www.linkedin.com/in/sambhav-gandhi/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
 <a href="https://x.com/Sambhav_Gandhi"><img src="https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white" /></a>
@@ -14,7 +14,7 @@ Full-Stack AI Engineer · 3+ years in fintech & AI · Software Engineer @ **Grac
 
 ### 👨‍💻 Experience
 
-- **Gracie Point**: Software Engineer · *2026 – now*
+- **Gracie Point Holdings**: Software Engineer · *2026 – now*
 - **DualMint**: Full Stack Engineer · *2025 – 2026*
 - **FINTAPP**: Frontend Intern → Senior Software Engineer · *2022 – 2025*
 
