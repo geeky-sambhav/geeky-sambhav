@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&duration=3000&pause=1000&color=6366F1&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Sambhav+%F0%9F%91%8B;Full-Stack+AI+Engineer;Building+LLM+products+end+to+end" alt="Sambhav Gandhi" />
+
 
 Full-Stack AI Engineer · 3+ years in fintech & AI · Software Engineer @ **Gracie Point Holdings**
 
