@@ -1,8 +1,10 @@
 <div align="center">
 
+# Sambhav Gandhi
 
+**Full-Stack AI Engineer** · Building LLM products end to end
 
-Full-Stack AI Engineer · 3+ years in fintech & AI · Software Engineer @ **Gracie Point Holdings**
+<sub>Software Engineer @ Gracie Point Holdings &nbsp;·&nbsp; 3+ years across fintech & AI</sub>
 
 <a href="https://www.linkedin.com/in/sambhav-gandhi/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
 <a href="https://x.com/Sambhav_Gandhi"><img src="https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white" /></a>
