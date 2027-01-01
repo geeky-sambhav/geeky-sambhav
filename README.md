@@ -27,6 +27,7 @@
 ### 🏆 Achievements
 
 - 🌏 **Crypto.com APAC Hackathon**: World Finalist
+- 🇮🇳 **Sarvam AI Build-in Hackathon**: Finalist
 - 🏅 **DevCreate**: Finalist
 - 🥇 **Sudohacks**: Winner
 - 🥈 **Codewars**: 1st Runner-up
